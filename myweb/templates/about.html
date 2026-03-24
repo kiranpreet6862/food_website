@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Page</title>
+
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="{% url 'home' %}">HOME</a></li>
+            <li><a href="{% url 'about' %}">ABOUT</a></li>
+            <li><a href="{% url 'menu' %}">MENU</a></li>
+            <li><a href="">TEAM</a></li>
+            <li><a href="">CONTACT</a></li>
+            <li><a href="{% url 'logout' %}">LOGOUT</a></li>
+        </ul>
+      </nav>
+
+        <section id="hero-section"> 
+            <div id="hero-content">  
+                <div id="hero-text">
+                    <h4>OUR MISSION</h4>
+                    <h2><b>About Us</b></h2>
+                    <p>Article evident arrived express highest men did boy. Mistress sensible entirely am so. 
+                        Quick can manor smart money hopes worth too. Comfort produce husband boy her had hearing. 
+                        Law others theirs passed but wishes. You day real less till dear read. Considered use dispatched 
+                        melancholy sympathize discretion led. Oh feel if up to till like.
+                    </p>
+                    <button type="button" id="hero-btn">READ MORE </button>
+                </div>
+                <div id="img">
+                    <img src="{% static 'images/hero-img.png' %}" id="hero-img">  
+                </div>
+            </div>
+        </section>
+
+        <section id="info-box1">
+            <div id="info-box1-content">
+                <p id="info-box1-text1">We make a small, intimate, and inviting space for an unforgettable meal</p>
+                <p id="info-box1-text2">Comfort produce husband boy her had hearing. Law others theirs passed but wishes. You day 
+                    real less till dear read. Considered use dispatched melancholy sympathize discretion led. 
+                    Oh feel if up to till like.
+                </p>
+                <button type="button" id="info-box1-btn">READ MORE</button> 
+            </div>    
+        </section>
+      
+        <footer id="footer">
+            <p id="p1">Sample text. Click to select the Text Element.</p>
+            <p id="p2">This site was created with the <a href="{% url 'home' %}">Nicepage</a></p>
+        </footer>
+    
+</body>
+</html>

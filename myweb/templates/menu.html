@@ -1,0 +1,111 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Page</title>
+
+    
+    <link rel="stylesheet" href="{% static 'css/menu.css' %}">
+</head>
+
+<body>
+
+    
+    <nav>
+        <ul>
+            <li><a href="{% url 'home' %}">HOME</a></li>
+            <li><a href="{% url 'about' %}">ABOUT</a></li>
+            <li><a href="{% url 'menu' %}">MENU</a></li>
+            <li><a href="#">TEAM</a></li>
+            <li><a href="#">CONTACT</a></li>
+            <li><a href="{% url 'logout' %}">LOGOUT</a></li>
+        </ul>
+    </nav>
+
+    <section class="contact-section1">
+            <div id="contact-content1">
+                <h1 id="contact-heading1">Flavour so good you’ll try to eat with your eyes</h1>
+                <p id="contact-text1">Sample text. Click to select the Text  Element.</p>
+                <div id="contact-info1">
+                    <img src="{% static 'images/contact_icon.png' %}" id="contact-img1">
+                    <span id="contact-number1" style="font-size: 20px;">
+                        <b>+1 (234) 567-8910</b>
+                    </span>
+                </div>
+        
+            </div>
+        </section>
+          
+        <h1 id="sb-heading"> Small Bites </h1>
+        <section id="small-bites">
+            
+            <div id="sb-container">
+                <div id="sb-img">
+                    <img src="{% static 'images/sb-img1.png' %}" id="sb-img1">
+                </div>
+                <div id="sb-text">
+                    <p class="bold"> GREEN PAPAYA SALAD $12 </p> 
+                    <p clss="normal">shrimp, chili & lime </p>
+
+                    <p class="bold"> BLACK PEPPER CALAMARI $14</p> 
+                    <p clss="normal">Galangal dressing, roasted rice, thai basil </p>
+
+                    <p class="bold"> TURMERIC SPICED CAULIFLOWER $11</p> 
+                    <p clss="normal">Sesame tofu dressing, furikake </p>
+
+                    <p class="bold"> KINGFISH SASHIMI $15</p> 
+                    <p clss="normal">Green nam jim, coconut & thai basil </p>
+
+                    <p class="bold"> CARAMELISED BETEL LEAF $12</p> 
+                    <p clss="normal">Pineapple, Chili </p>
+
+                    <p class="bold"> PACIFIC OYSTERS (PRICE PER PIECE) $5</p> 
+                    <p clss="normal">Ponzu, sriracha </p>
+
+                    <p class="bold"> THAI CHICKEN LETTUCE CUPS $13</p> 
+                    <p clss="normal">Chilis, thai basil, crispy garlic, fried egg</p>
+                </div>
+            </div>
+        </section>
+
+        <h1 id="hd-heading"> Hot dishes </h1>
+        <section id="hot-dishes">
+            
+            <div id="hd-container">
+                <div id="hd-text">
+                    <p class="bold"> SESAME CHICKEN $12 </p> 
+                    <p clss="normal">shrimp, chili & lime </p>
+
+                    <p class="bold"> CHICKEN WINGS $18</p> 
+                    <p clss="normal">Galangal dressing, roasted rice, thai basil </p>
+
+                    <p class="bold"> RIBEYE BITES ROASTED $22</p> 
+                    <p clss="normal">Sesame tofu dressing, furikake </p>
+
+                    <p class="bold"> BLACKENED FISH SANDWICH $23</p> 
+                    <p clss="normal">Green nam jim, coconut & thai basil </p>
+
+                    <p class="bold"> SIJI CHUN "FOUR SEASONS" $9</p> 
+                    <p clss="normal">Pineapple, Chili </p>
+
+                    <p class="bold"> BLACK PEPPER CHILI CHICKEN $12</p> 
+                    <p clss="normal">Ponzu, sriracha </p>
+                </div>
+                <div id="hd-img">
+                    <img src="{% static 'images/hd-img1.png' %}" id="hd-img1">
+                </div>
+            </div>
+        </section>
+        
+        
+
+    
+    <footer id="footer">
+        <p id="p1">Sample text. Click to select the Text Element.</p>
+        <p id="p2">This site was created with the <a href="{% url 'home' %}">Nicepage</a></p>
+    </footer>
+
+</body>
+</html>

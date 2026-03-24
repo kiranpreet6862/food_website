@@ -1,0 +1,209 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website | Home Page</title>
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+</head>
+<body>
+      <nav>
+        <ul>
+            <li><a href="{% url 'home' %}">HOME</a></li>
+            <li><a href="{% url 'about' %}">ABOUT</a></li>
+            <li><a href="{% url 'menu' %}">MENU</a></li>
+            <li><a href="">TEAM</a></li>
+            <li><a href="">CONTACT</a></li>
+            <li><a href="{% url 'logout' %}">LOGOUT</a></li>
+        </ul>
+      </nav>
+    <div id="hero-section">
+        <img src="{% static 'images/home-bg.png' %}" id="home-bg"> 
+         <div id="hero-content">
+            <div id="circle">
+                <h1 id="circle-text">40%</h1>
+                <h4 id="circle-subtext">BUSINESS LUNCH</h4>
+            </div>
+            <p id="tagline">Where every <br> ingredient <br>tells a story</p>
+            <button id="hero-btn" onclick="window.location.href='{% url 'home' %}'">READ MORE</button>
+        </div>
+    </div>
+
+    
+
+    <div id="view_menu">
+        <p id="menu_heading">
+            <br>
+            <b>View Our Menu</b>
+        </p>
+        <section id="menu_section">
+            <div class="menu-item" id="box1"><br>
+                <div><img src="{% static 'images/hot-pizza.png' %}" id="menu-img"></div><br>
+                <div font-size="30px"><b>HOT PIZZA</b></div><br>
+                <button class="menu-btn" onclick="window.location.href='{% url 'home' %}'">Read More</button>
+                
+            </div>
+            <div class="menu-item" id="box2"><br>
+                <div ><img src="{% static 'images/salad.png' %}" id="menu-img"></div><br>
+                <div id="div" font-size="30px"><b>SALADS</b></div><br>
+                <button class="menu-btn" onclick="window.location.href='{% url 'home' %}'">Read More</button>
+            </div>
+            <div class="menu-item" id="box3"><br>
+                <div ><img src="{% static 'images/dessert.png' %}" id="menu-img"></div><br>
+                <div id="div" font-size="30px"><b>DESSERTS</b></div><br>
+                <button class="menu-btn" onclick="window.location.href='{% url 'home' %}'">Read More</button>
+            </div>
+            <div class="menu-item" id="box4"><br>
+                <div ><img src="{% static 'images/drinks.png' %}" id="menu-img"></div><br>
+                <div id="div" font-size="30px"><b>DRINKS</b></div><br>
+                <button class="menu-btn" onclick="window.location.href='{% url 'home' %}'">Read More</button>
+            </div>
+
+        </section> 
+
+        <section class="contact-section1">
+            <div id="contact-content1">
+                <h1 id="contact-heading1">Keep up to date with us</h1>
+                <p id="contact-text1">Sample text. Click to select the Text <br> Element.</p>
+                <div id="contact-info1">
+                    <img src="{% static 'images/contact_icon.png' %}" id="contact-img1">
+                    <span id="contact-number1" style="font-size: 20px;">
+                        <b>+1 (234) 567-8910</b>
+                    </span>
+                </div>
+        
+            </div>
+        </section>
+
+
+
+    </div>
+
+    <section class="dish1">
+        <img src="{% static 'images/dish1.png' %}" id="dish1-img">
+        <div id="dish1-content">
+            <p> OUR RESTAURANT</p>
+            <h1><b>A culinary <br> adventure for all<br> the senses</h1>
+            <button id="read_more1" onclick="window.location.href='{% url 'home' %}'"><b>READ MORE</b></button>
+        </div>
+    </section>
+
+    <section id="blog-section">
+        
+        <h1 style="text-align: center;">Check Our Blog</h1>
+        <div id="blog-content">
+            <div class="blog-posts">
+                <div class="blog-post" id="post1">
+                     <img src="{% static 'images/blog1.png' %}" class="blog-img">
+                    <h3 class="blog-heading"><b>POST 6 HEADLINE</b></h3>
+                    <p style="font-size: 10px;">Sample small text. Lorem <br>ipsum dolor sit amet</p>
+                    <button class="blog-btn" onclick="window.location.href='{% url 'home' %}'"><b>Read More</b></button>  
+                </div>
+                <div class="blog-post" id="post2">
+                    <img src="{% static 'images/blog2.png' %}" class="blog-img">
+                    <h3 class="blog-heading"><b>POST 5 HEADLINE</b></h3>
+                    <p style="font-size: 10px;">Sample small text. Lorem <br>ipsum dolor sit amet</p>
+                    <button class="blog-btn" onclick="window.location.href='{% url 'home' %}'"><b>Read More</b></button> 
+                </div>
+                <div class="blog-post" id="post3">
+                    <img src="{% static 'images/blog3.png' %}" class="blog-img">
+                    <h3 class="blog-heading"><b>POST 4 HEADLINE</b></h3>
+                    <p style="font-size: 10px; ">Sample small text. Lorem <br>ipsum dolor sit amet</p>
+                    <button class="blog-btn" onclick="window.location.href='{% url 'home' %}'"><b>Read More</b></button> 
+                </div>  
+                <div class="blog-post" id="post3">
+                    <img src="{% static 'images/blog3.png' %}" class="blog-img">
+                    <h3 class="blog-heading"><b>POST 3 HEADLINE</b></h3>
+                    <p style="font-size: 10px;">Sample small text. Lorem <br>ipsum dolor sit amet</p>
+                    <button class="blog-btn" onclick="window.location.href='{% url 'home' %}'"><b>Read More</b></button>
+                </div>  
+            </div>
+        </div>
+    </section>
+    
+     <section class="dish2">
+        <img src="{% static 'images/dish2.png' %}" id="dish2-img">
+        <div id="dish2-content">
+            <p> OUR RESTAURANT</p>
+            <h1><b>The magic of <br> the kitchen<b></h1>
+            <button id="read_more2" onclick="window.location.href='{% url 'home' %}'"><b>READ MORE</b></button>
+        </div>
+    </section>
+
+    <section class="contact-section2">
+            <div id="contact-content2">
+                <h1 id="contact-heading2">Keep up to date with us</h1>
+                <p id="contact-text2">Sample text. Click to select the Text <br> Element.</p>
+                <div id="contact-info2">
+                    <input type="email" placeholder="   Enter a valid email" id="contact-input">
+                    <button type="submit" id="contact-submit">SUBMIT</button>
+                </div>
+        
+            </div>
+    </section>
+
+    <section class="dish3">
+        <img src="{% static 'images/dish3.png' %}" id="dish3-img">
+        <div id="dish3-content">
+            <p> OUR RESTAURANT</p>
+            <h1><b>A new way to <br>experience food <b></h1>
+            <button id="read_more3" onclick="window.location.href='{% url 'home' %}'"><b>READ MORE</b></button>
+        </div>
+    </section>
+
+    <section class="main-contact-info">
+        <div id="mci-container">
+            <div id="left">
+                <div id="circle">
+                    <p id="p1">40%</p>
+                    <br>
+                    <p id="p2">BUSINESS LUNCH</p>
+                </div>
+                <p>Our Contact</p>
+                <button type="submit" id="left-btn" onclick="window.location.href='{% url 'home' %}'">READ MORE</button>
+            
+            </div>
+            <div id="right">
+                <div id="row1">
+                    <img src="{% static 'images/mci-img1.png' %}" id="mci-img1">
+                    
+                    <div id="row1-text">
+                        <h4>CHART TO US</h4>
+                        <p>Our freindly team is here to help. </p>
+                        <a href="">hi@ourcompany</a>
+                    </div>
+                    
+                </div>
+                <div id="row2">
+
+                    <img src="{% static 'images/mci-img2.png' %}" id="mci-img2">
+                    <div id="row2-text">
+                        <h4>OFFICE</h4>
+                        <p>Come say hello at our office HQ. </p>
+                        <a href="">121 Rock Street, 21 Avenue,<br>New York,NY 92103-9000</a>
+                    </div>
+                </div>
+                <div id="row3">
+                    <img src="{% static 'images/mci-img3.png' %}" id="mci-img3">
+                    <div id="row3-text">
+                        <h4>PHONE</h4>
+                        <p>Mon-Fri from 8am to 5am </p>
+                        <a href="">+1(555)000-000</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <footer id="footer">
+        <p id="p1">Sample text. Click to select the Text Element.</p>
+        <p id="p2">This site was created with the <a href="{% url 'home' %}">Nicepage</a></p>
+    </footer>
+    
+
+
+    
+</body>
+</html>
